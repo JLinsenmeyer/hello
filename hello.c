@@ -12,7 +12,8 @@
 
 int main (int argc, char **argv) {
 
-    printf("Jeff Linsenmeyer\n");
+    printf("Jeff Linsenmeyer!\n");
+    printf("Computer Engineering\n");
     return 0;
-    
+
 }
